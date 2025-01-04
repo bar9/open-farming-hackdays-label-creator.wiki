@@ -1,6 +1,6 @@
-### 0.2.1 / 0.2.2 (-04.01.24)
+### 0.2.1 / 0.2.2 /0.2.3 / 0.2.4 (-05.01.24)
 * Design & Icons leicht angepasst
-* kleine technische Anpassungen (ohne sichtbare Auswirkungen)
+* kleine technische Anpassungen und Aufräumarbeiten (ohne sichtbare Auswirkungen)
 
 ### 0.2.0 (19.12.24)
 * Neues Detail-Fenster für einzelne Zutaten
