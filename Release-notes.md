@@ -1,4 +1,10 @@
-### 0.2.1 / 0.2.2 /0.2.3 / 0.2.4 (-05.01.24)
+### 0.2.7 (30.01.25)
+* Zutatenliste: Mehrere Nennungen der gleichen Zutat werden neu zusammenaddiert
+* Zusatzinformationen, Aufbewahrungshinweis: Mehrzeilige Eingaben führen zu mehrzeiligen ausgaben auf der Etikette (Zeilenumbrüche)
+* Datumsformat: DD.MM.YYYY auch auf Etikette
+* Korrektur Schreibfehler Infotext
+
+### 0.2.1 / 0.2.2 /0.2.3 / 0.2.4 (-05.01.25)
 * Design & Icons leicht angepasst
 * kleine technische Anpassungen und Aufräumarbeiten (ohne sichtbare Auswirkungen)
 
