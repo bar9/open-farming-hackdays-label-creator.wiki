@@ -1,3 +1,9 @@
+### 0.2.9 (13.02.25)
+* 3 neue Felder im Adressblock: Email, Telefon, Website
+
+### 0.2.8 (6.02.25)
+* Pflege der Bezeichnungen mit POEditor (Übersetzung möglich)
+
 ### 0.2.7 (30.01.25)
 * Zutatenliste: Mehrere Nennungen der gleichen Zutat werden neu zusammenaddiert
 * Zusatzinformationen, Aufbewahrungshinweis: Mehrzeilige Eingaben führen zu mehrzeiligen ausgaben auf der Etikette (Zeilenumbrüche)
