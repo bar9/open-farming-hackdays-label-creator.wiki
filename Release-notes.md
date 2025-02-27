@@ -1,3 +1,6 @@
+### 0.2.10 (27.02.25)
+* Diverse Hilfetexte hinzugefügt, Beschriftungen und Platzhalter angepasst
+
 ### 0.2.9 (13.02.25)
 * 3 neue Felder im Adressblock: Email, Telefon, Website
 
