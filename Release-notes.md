@@ -1,3 +1,6 @@
+### 0.2.11 (03.03.25)
+* Gruppierung Formular (Menge/Preis, Andresse ganz unten)
+
 ### 0.2.10 (27.02.25)
 * Diverse Hilfetexte hinzugefügt, Beschriftungen und Platzhalter angepasst
 
