@@ -1,4 +1,4 @@
-### 0.3.11 (25.03.25)
+### 0.3.0 (25.03.25)
 Menge und Preis:
 * Auswahl Volumen - oder Gewichtseinheit, dynamische Felder bei Preis, die von der Einheit abhängig sind
 * optionales Abtropfgewicht
