@@ -1,3 +1,10 @@
+### 0.3.11 (25.03.25)
+Menge und Preis:
+* Auswahl Volumen - oder Gewichtseinheit, dynamische Felder bei Preis, die von der Einheit abhängig sind
+* optionales Abtropfgewicht
+* Einheitspreis bei Einheiten wie 250g, 1kg, 500ml, etc.
+* Berechnung Dreisatz Total / Preis pro X / Menge
+
 ### 0.2.11 (03.03.25)
 * Gruppierung Formular (Menge/Preis, Andresse ganz unten)
 
