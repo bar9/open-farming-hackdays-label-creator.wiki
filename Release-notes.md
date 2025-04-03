@@ -1,3 +1,6 @@
+### 0.3.1 (03.04.25)
+Update DaisyUI auf V5 -> Sichtbare Änderungen am Theme (diese können wir jederzeit in eine andere Richtung lenken). Fokus auf Stabilität, Behebung von einigen Bugs mit Modal-Fenstern (Hilfetexte)
+
 ### 0.3.0 (25.03.25)
 Menge und Preis:
 * Auswahl Volumen - oder Gewichtseinheit, dynamische Felder bei Preis, die von der Einheit abhängig sind
