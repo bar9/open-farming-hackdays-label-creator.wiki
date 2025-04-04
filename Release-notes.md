@@ -1,3 +1,6 @@
+### 0.3.2 (04.04.25)
+Updates aller verwendeten Dependencies auf die neusten Versionen
+
 ### 0.3.1 (03.04.25)
 Update DaisyUI auf V5 -> Sichtbare Änderungen am Theme (diese können wir jederzeit in eine andere Richtung lenken). Fokus auf Stabilität, Behebung von einigen Bugs mit Modal-Fenstern (Hilfetexte)
 
