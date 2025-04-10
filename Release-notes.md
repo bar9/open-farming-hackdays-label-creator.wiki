@@ -1,5 +1,10 @@
 ### 0.3.3 (10.04.25)
 Swap-Button für Ein-Ausschaltbares Abtropfgewicht, fehlende Hilfetexte ergänzt
+--- Milestone Prototyp 3
+* Eingabe von Produktname, Sachbezeichnung und Zutaten inkl. zusammengesetzte Zutaten
+* Ausgabe Zutatenliste mit Berücksichtigung von Allergenen (Fettdruck), namensgebende Zutaten werden in % ausgegeben
+* Ein- und Ausgabe Gewicht/Preis in verschiedenen Kombinationen, geführte minimale Eingabe
+* Adresseingabe mit div. optionalen Feldern
 
 ### 0.3.2 (04.04.25)
 Updates aller verwendeten Dependencies auf die neusten Versionen
