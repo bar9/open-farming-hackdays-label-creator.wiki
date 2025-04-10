@@ -1,4 +1,4 @@
-### 0.3.3 (04.04.25)
+### 0.3.3 (10.04.25)
 Swap-Button für Ein-Ausschaltbares Abtropfgewicht, fehlende Hilfetexte ergänzt
 
 ### 0.3.2 (04.04.25)
