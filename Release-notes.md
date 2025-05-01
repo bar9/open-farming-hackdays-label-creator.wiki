@@ -1,3 +1,7 @@
+### 0.3.5 (01.05.25)
+* Möglichkeit, kein Haltbarkeits-/ Verbrauchsdatum zu wählen (z.B. für reinen Essig)
+* Formatierungen und Textanpassungen
+
 ### 0.3.4 (10.04.25)
 * Impressum Link
 
