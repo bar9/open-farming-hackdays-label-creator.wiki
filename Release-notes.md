@@ -1,3 +1,6 @@
+### 0.3.6 (22.05.25)
+* Validierung Pflichtfelder mit Markierung von fehlenden Eingaben auch auf der Etikette
+
 ### 0.3.5 (01.05.25)
 * Möglichkeit, kein Haltbarkeits-/ Verbrauchsdatum zu wählen (z.B. für reinen Essig)
 * Formatierungen und Textanpassungen
