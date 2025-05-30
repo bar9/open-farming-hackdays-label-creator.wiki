@@ -1,3 +1,8 @@
+### 0.3.7 (30.05.25)
+* Validierung Gewicht/Volumen
+* Validierungen werden rot hinterlegt statt umrahmt, und sind nur noch sichtbar, wenn ein Feld "besucht" wurde
+* Zutat hinzufügen neu innerhalb des Modals
+
 ### 0.3.6 (22.05.25)
 * Validierung Pflichtfelder mit Markierung von fehlenden Eingaben auch auf der Etikette
 
