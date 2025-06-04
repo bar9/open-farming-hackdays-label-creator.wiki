@@ -1,3 +1,7 @@
+### 0.3.8 (04.06.25)
+* Option, keine Zutatenliste auszufüllen und anzuzeigen (Einzelzutat)
+* Theme Wechsel (schlichter)
+
 ### 0.3.7 (30.05.25)
 * Validierung Gewicht/Volumen
 * Validierungen werden rot hinterlegt statt umrahmt, und sind nur noch sichtbar, wenn ein Feld "besucht" wurde
