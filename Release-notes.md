@@ -1,3 +1,7 @@
+### 0.3.9 (13.06.25)
+* Erweiterung Auswahlvorschläge für Zutatenliste
+* Korrektur Maltodextrin auf Weizenbasis (Allergen)
+
 ### 0.3.8 (04.06.25)
 * Option, keine Zutatenliste auszufüllen und anzuzeigen (Einzelzutat)
 * Theme Wechsel (schlichter)
