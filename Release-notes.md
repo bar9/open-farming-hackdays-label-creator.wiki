@@ -1,3 +1,6 @@
+### 0.4.0 (17.07.25)
+* Eingangstor für verschiedene Konfigurationen (CH-Lebensmittelrecht, Bio, Bio Knospe)
+
 ### 0.3.9 (13.06.25)
 * Erweiterung Auswahlvorschläge für Zutatenliste
 * Korrektur Maltodextrin auf Weizenbasis (Allergen)
