@@ -1,3 +1,23 @@
+### 0.4.5 (31.07.25)
+* Addieren von gleichen Zutaten
+* Bugfix auf Entwicklungsumgebung bei neuen Pfaden
+
+### 0.4.4 (24.07.25)
+* Abtropfgewicht Wert an GUI anpassen
+* Kurzer Link via tinyurl
+* Hilfetext Grundpreis Label dynamisch
+
+### 0.4.3 (18.07.25)
+* Übersetzungen
+* Platzierung Menu
+
+### 0.4.2 (17.07.25)
+* Bugfix Link kopieren
+* Logos
+
+### 0.4.1 (17.07.25)
+* aktuell ausgewählter Bereich im Menu sichtbar
+
 ### 0.4.0 (17.07.25)
 * Eingangstor für verschiedene Konfigurationen (CH-Lebensmittelrecht, Bio, Bio Knospe)
 
