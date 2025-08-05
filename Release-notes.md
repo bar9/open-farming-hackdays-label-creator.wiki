@@ -1,3 +1,6 @@
+### 0.4.6 (05.08.25)
+* Verschiedene Kombinationen von Menge/Preis inkl. Berechnungen auf der Label-Vorschau korrigiert
+
 ### 0.4.5 (31.07.25)
 * Addieren von gleichen Zutaten
 * Bugfix auf Entwicklungsumgebung bei neuen Pfaden
