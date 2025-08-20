@@ -1,3 +1,9 @@
+### 0.4.7 (20.08.25)
+* Warnung Datenverlust beim Wechsel des Standards
+* Icon CH Bio angepasst
+* Footer auch auf Startseite
+* Tags für Standards (In Entwicklung / Disclaimer Milch/Fleisch)
+
 ### 0.4.6 (05.08.25)
 * Verschiedene Kombinationen von Menge/Preis inkl. Berechnungen auf der Label-Vorschau korrigiert
 
