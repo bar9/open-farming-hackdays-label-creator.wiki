@@ -1,3 +1,9 @@
+### 0.6.0 (11.09.25)
+* Zusammengesetzte Zutaten speichern: Häufig verwendete zusammengesetzte Zutaten können jetzt gespeichert und wiederverwendet werden
+* Kategorie-Anzeige: Automatische Anzeige der Zutatenkategorie aus der CH-Nährwert-Datenbank
+* Manuelle Allergen-Kennzeichnung bei nicht katalogisierten Zutaten, auch bei Bestandteilen von zusammengesetzten Zutaten
+* leicht überarbeitete Benutzeroberfläche mit verbesserter Übersichtlichkeit
+
 ### 0.4.7 (20.08.25)
 * Warnung Datenverlust beim Wechsel des Standards
 * Icon CH Bio angepasst
