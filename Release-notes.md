@@ -1,4 +1,4 @@
-### 0.6.0 (11.09.25)
+### 0.6.1 (11.09.25)
 * Zusammengesetzte Zutaten speichern: Häufig verwendete zusammengesetzte Zutaten können jetzt gespeichert und wiederverwendet werden
 * Kategorie-Anzeige: Automatische Anzeige der Zutatenkategorie aus der CH-Nährwert-Datenbank
 * Manuelle Allergen-Kennzeichnung bei nicht katalogisierten Zutaten, auch bei Bestandteilen von zusammengesetzten Zutaten
