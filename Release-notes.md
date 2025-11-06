@@ -1,3 +1,11 @@
+### 0.7.0 (06.11.25)
+  - Herkunftsangaben implementiert (AP7): Umsetzung der Schweizer Herkunftskennzeichnungspflicht mit automatischer Validierung für verschiedene Zutatentypen (>50%, namensgebende Zutaten, Bio Knospe, Rindfleisch
+  >20%)
+  - Anzeige von Bio-Knospe und Umstellungs Logos (wenn Bedingungen bez. Herkunft erfüllt sind)
+  - erweiterte Zutatenverwaltung: neue einheitliche Zutateneingabe mit BLV-API Integration, automatischer Kategorisierung und Symbol-System für Fleisch, Fisch, Milchprodukte, Eier und landwirtschaftliche Zutaten
+  - div. Testfeedback
+  - technische modernisierung: zentralisierter Category Service, erweiterte Testabdeckung mit über 40 neuen Tests und optimierte Code-Architektur
+
 ### 0.6.1 (11.09.25)
 * Zusammengesetzte Zutaten speichern: Häufig verwendete zusammengesetzte Zutaten können jetzt gespeichert und wiederverwendet werden
 * Kategorie-Anzeige: Automatische Anzeige der Zutatenkategorie aus der CH-Nährwert-Datenbank
