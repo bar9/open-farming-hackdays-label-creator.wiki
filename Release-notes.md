@@ -6,8 +6,7 @@
   - BioCH und Bio Knospe können pro Zutat nur noch "entweder oder" angewählt werden, nicht beide zusammen.
 
 ### 0.7.0 (06.11.25)
-  - Herkunftsangaben implementiert (AP7): Umsetzung der Schweizer Herkunftskennzeichnungspflicht mit automatischer Validierung für verschiedene Zutatentypen (>50%, namensgebende Zutaten, Bio Knospe, Rindfleisch
-  >20%)
+  - Herkunftsangaben implementiert (AP7): Umsetzung der Schweizer Herkunftskennzeichnungspflicht mit automatischer Validierung für verschiedene Zutatentypen (>50%, namensgebende Zutaten, Bio Knospe, Rindfleisch >20%)
   - Anzeige von Bio-Knospe und Umstellungs Logos (wenn Bedingungen bez. Herkunft erfüllt sind)
   - erweiterte Zutatenverwaltung: neue einheitliche Zutateneingabe mit BLV-API Integration, automatischer Kategorisierung und Symbol-System für Fleisch, Fisch, Milchprodukte, Eier und landwirtschaftliche Zutaten
   - div. Testfeedback
