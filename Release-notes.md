@@ -1,3 +1,10 @@
+### 0.7.1 (02.12.25)
+  - Zertifizerungsstelle (BioCH & Knospe)
+  - Korrekturen Bedingungen Bio-Knospe Logo Darstellung auf der Etikette
+  - Umbenennung "Declarino" im Titel
+  - Bugfix: Berechnetes Gewicht auf Etikette hat in bestimmten Fällen nicht funktioniert.
+  - BioCH und Bio Knospe können pro Zutat nur noch "entweder oder" angewählt werden, nicht beide zusammen.
+
 ### 0.7.0 (06.11.25)
   - Herkunftsangaben implementiert (AP7): Umsetzung der Schweizer Herkunftskennzeichnungspflicht mit automatischer Validierung für verschiedene Zutatentypen (>50%, namensgebende Zutaten, Bio Knospe, Rindfleisch
   >20%)
