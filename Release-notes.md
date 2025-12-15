@@ -1,3 +1,6 @@
+### 0.7.2 (15.12.25)
+  - Bugfix Datumsfeld (führte zu "Freeze" der Applikation)
+
 ### 0.7.1 (02.12.25)
   - Zertifizerungsstelle (BioCH & Knospe)
   - Korrekturen Bedingungen Bio-Knospe Logo Darstellung auf der Etikette
