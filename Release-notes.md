@@ -1,3 +1,23 @@
+### 0.8.0 (15.01.26)
+ - Haltbarkeit -> Link zum Merkblatt in Hilfetext
+ - DB-Info Tags entfernt
+ - Mengenangabe in ml möglich für Zutaten (für %-Berechnung wird aber Masse mit Dichte von Wasser verwendet)
+ - Button „Speichern und übertragen“ umbenannt in „Alle Mengen anpassen“
+ - Zutaten:Fokus springt ins erste Feld
+ - Zutat Details: Bleistift-Symbol
+ - Zutatenliste: Tabellentitel entfernt, Checkbox „keine Zutatenliste“ nur wenn Liste noch leer ist
+ - Zutatenliste: Validierungen in Zutatenliste erscheinen erst wenn "Rezeptur vollständig eingegeben" markiert wurde
+ - Regeln: Herkunftsland ist nicht erforderlich für namensgebende Zutaten
+ - Zutatenliste: Benennung „Bio“ statt „BioCH“ für Checkbox
+ - Zutatenliste: Bio / aus Umstellung sind "mutually exclusive"
+ - Salz/Wasser darf nicht „Bio“ sein
+ - Regeln: Entfernung falscher „in Umstellung“ - Logik
+ - allg. Formatierung Pflichtfelder
+ - Herkunft: Mehrere Angaben möglich
+ - Teilweise Umsetzung neue Attribute für Zusammengesetzte Zutaten
+ - Herkunftsangabe erscheint auf Etikett,
+ - Bio-"*" mit Legende
+
 ### 0.7.2 (15.12.25)
   - Bugfix Datumsfeld (führte zu "Freeze" der Applikation)
 
