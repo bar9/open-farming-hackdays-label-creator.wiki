@@ -1,3 +1,6 @@
+### 0.8.1 (03.02.26)
+- Bugfixes
+
 ### 0.8.0 (15.01.26)
  - Haltbarkeit -> Link zum Merkblatt in Hilfetext
  - DB-Info Tags entfernt
