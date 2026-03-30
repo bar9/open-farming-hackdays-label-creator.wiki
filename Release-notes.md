@@ -1,3 +1,6 @@
+### 0.8.3 (30.03.26)
+- Disclaimer mit Haftungsausschluss
+
 ### 0.8.1 (03.02.26)
 - Bugfixes
 
