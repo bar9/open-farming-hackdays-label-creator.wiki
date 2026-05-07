@@ -1,3 +1,25 @@
+  ### 0.8.6 (06.05.26)                                                                                                                                                                                                              
+  - Declarino-Logo im Header und auf der Startseite (Production-Variante)                                                                                                                                                           
+  - Disclaimer wird beim Akzeptieren grün hervorgehoben und kompakter dargestellt                                                                                                                                                   
+  - Disclaimer-Akzeptanz wird zuverlässig in localStorage gespeichert (auch nach Reload)                                                                                                                                            
+  - Bio-/Knospe-Marketinghinweise in einheitlicher, neutraler Farbgebung                                                                                                                                                            
+  - Fehlermeldung beim Link-Kürzen ist jetzt übersetzbar                                                                                                                                                                            
+  - Robustere Sortierung der Zutaten (kein Crash mehr bei nicht vergleichbaren Mengen)                                                                                                                                              
+  - Update aller Dependencies, automatisierte End-to-End-Testsuite                                                                                                                 
+                                                                                                                                                                                                                                    
+  ### 0.8.5 (23.04.26)                                                                                                                                                                                                              
+  - Adresseingabe wird mehrzeilig auf der Etikette ausgegeben (Zeilenumbrüche bleiben erhalten)                                                                                                                                     
+  - Mehrere Herkunftsangaben werden auf separaten Zeilen ausgegeben                                                                                                                                                                 
+  - Kompakte Knospe-Symbole in der Zutatenliste (mit/ohne Schweizer Kreuz)                                                                                                                                                          
+  - Disclaimer-Box neutral statt als Warnung dargestellt                                                                                                                                                                            
+  - Diverse Bugfixes und Detailkorrekturen aus dem Bio-Test-Feedback                                                                                                                                                                
+                                                                                                                                                                                                                                    
+  ### 0.8.4 (09.04.26)                                                                                                                                                                                                              
+  - Neues "Stacked Cards"-Layout für Zutaten und Unterzutaten – räumliche Bearbeitung statt verschachtelter Modale                                                                                                                  
+  - Disclaimer-Text präzisiert (Declarino als Hilfsmittel, Verantwortung bleibt bei der Nutzerin / dem Nutzer)                                                                                                                                                                                                                
+  - Refactoring der Datenstrukturen: Vereinheitlichung des Zutatenmodells, gemeinsame Page-Struktur für Lebensmittelrecht / Bio / Knospe                                                                                            
+  - Stark erweiterte Testabdeckung (Bio, Knospe, Herkunft, Allergene, Validierung, gespeicherte Zutaten) 
+
 ### 0.8.3 (30.03.26)
 - Disclaimer mit Haftungsausschluss
 
