@@ -5,6 +5,7 @@
   - Speichern-Button bei zusammengesetzten Zutaten; «Ei» nicht mehr falsch kategorisiert
   - Sortieren innerhalb Unterzutaten nach Gewicht
   - Erlaubte Nicht-Knospe Produkte zulassen
+  - relevantere, priorisierte Suchvorschläge — auch für kurze Begriffe
 
   ### 0.8.6 (06.05.26)                                                                                                                                                                                                              
   - Declarino-Logo im Header und auf der Startseite (Production-Variante)                                                                                                                                                           
