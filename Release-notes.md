@@ -1,3 +1,11 @@
+  ### 0.8.7 (26.05.2026)
+  - Zusammengesetzte Zutaten: Gewicht top-down, Qualität & Allergene bottom-up.
+  - Neu «Bio (Knospe) Import» (Knospe = CH gesperrt, Import mit Herkunftsland); Herkunft «Import».
+  - Herkunft nur auf einer Ebene; Validierungen erkennen aggregierte Herkunft.
+  - Speichern-Button bei zusammengesetzten Zutaten; «Ei» nicht mehr falsch kategorisiert
+  - Sortieren innerhalb Unterzutaten nach Gewicht
+  - Erlaubte Nicht-Knospe Produkte zulassen
+
   ### 0.8.6 (06.05.26)                                                                                                                                                                                                              
   - Declarino-Logo im Header und auf der Startseite (Production-Variante)                                                                                                                                                           
   - Disclaimer wird beim Akzeptieren grün hervorgehoben und kompakter dargestellt                                                                                                                                                   
