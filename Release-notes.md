@@ -1,3 +1,7 @@
+  ### 0.8.8 (04.06.2026)  
+  - Neues declarino.ch Logo
+  - Alias-Tabelle mit häufigsten Zutaten aktualisiert (Butter, Mehl, Eier, Rüebli, ...)
+
   ### 0.8.7 (26.05.2026)
   - Zusammengesetzte Zutaten: Gewicht top-down, Qualität & Allergene bottom-up.
   - Neu «Bio (Knospe) Import» (Knospe = CH gesperrt, Import mit Herkunftsland); Herkunft «Import».
