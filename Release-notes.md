@@ -1,4 +1,16 @@
-  ### 0.8.8 (04.06.2026)  
+### 0.8.9 (17.06.2026)
+  - Knospe-Auswahl neu mit Logo-Buttons (Knospe / Umstellungsknospe, Schweiz / Import) – inkl. «Umstellungsknospe Import»
+  - Zusammengesetzte Zutaten: Menge, Allergen, Herkunft und Qualität direkt bearbeitbar; bereits auf einer Unterzutat definierte Werte werden ausgegraut (Hinweis «Über Unterzutaten definiert»)
+  - Ganze zusammengesetzte Zutat kann als Knospe ausgezeichnet werden (Knospe-Auswahl auch auf oberster Ebene)
+  - Bio-Stern nur noch auf einer Ebene – die Oberzutat wiederholt den Stern der Unterzutaten nicht mehr
+  - Herkunft «Import» wird nicht mehr wörtlich auf der Etikette ausgegeben
+  - Herkunft-Aggregation: nicht-landwirtschaftliche Zutaten (z. B. Salz) liefern keine Herkunft mehr an die Oberzutat
+  - «Mehl» wird nicht mehr automatisch zu Weizenmehl; «Butter» führt sauber zu «Kochbutter»
+  - Etiketten-Vorschau lässt sich mit korrekten Abständen kopieren (Datum, Gewicht, Preis)
+  - Tooltips erscheinen sofort; interne Notizfelder (Begründungen) als «nicht auf der Etikette» gekennzeichnet
+  - Neues declarino.ch-Favicon und Browser-Titel  
+
+### 0.8.8 (04.06.2026)  
   - Neues declarino.ch Logo
   - Alias-Tabelle mit häufigsten Zutaten aktualisiert (Butter, Mehl, Eier, Rüebli, ...)
 
