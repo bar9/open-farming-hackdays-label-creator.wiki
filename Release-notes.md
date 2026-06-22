@@ -1,3 +1,10 @@
+### 0.8.10 (22.06.2026)
+  - Mengen von Unterzutaten können als Prozentsatz der Gesamtmenge erfasst werden – die Gesamtmenge (g/ml) bleibt editierbar, Prozente müssen nicht 100 % ergeben
+  - Mengenfeld zeigt neu den Zutatennamen an («Menge <Zutat>»)
+  - Hinweis «Über Unterzutaten definiert» erscheint jetzt sichtbar über dem Feld (vorher am Modalrand abgeschnitten)
+  - «Mehl» wird wieder automatisch zu «Weizenmehl»
+  - Standard-Auswahl: «BioV» umbenannt zu «Bio-Verordnung»
+  - Trägerschaft-Logoleiste mit ausgewogenem Abstand (oben/unten)
 ### 0.8.9 (17.06.2026)
   - Knospe-Auswahl neu mit Logo-Buttons (Knospe / Umstellungsknospe, Schweiz / Import) – inkl. «Umstellungsknospe Import»
   - Zusammengesetzte Zutaten: Menge, Allergen, Herkunft und Qualität direkt bearbeitbar; bereits auf einer Unterzutat definierte Werte werden ausgegraut (Hinweis «Über Unterzutaten definiert»)
