@@ -1,3 +1,21 @@
+### 0.8.11 (03.07.2026)
+  - Umstellungsknospe auf der Etikette: offizielle Bio-Suisse-Logos (mit/ohne Schweizer Kreuz, dreisprachig) sobald eine Zutat aus Umstellung stammt – mit dem Hinweis «Hergestellt im Rahmen der Umstellung auf die biologische Landwirtschaft.» direkt links vom Logo
+  - Knospe-Auswahl im Zutatenfenster: echte Umstellungsknospe-Logos statt abgedunkelter Knospe; Beschriftung neu nur «Herkunft Schweiz» / «Herkunft Import»; Herkunftsfeld direkt unter den Knospe-Buttons, Wildsammlung zuunterst im Fenster
+  - Herkunfts-Prüfung überarbeitet: rote Meldung nur noch für Import-Knospe-Zutaten ohne Herkunftsland, wenn die Import-Knospe auf der Etikette erscheint; nicht-landwirtschaftliche Zutaten (z. B. Dicarbonat) verlangen nie eine Herkunft
+  - Milchprodukte zeigen die Herkunft jetzt auch bei Eingabe aus der lokalen Datenbank – «Butter (CH)» erscheint korrekt (vorher nur «Milch»)
+  - Zusammengesetzte Zutaten: auf der Oberzutat erfasste Herkunft erscheint neu auf der Etikette (vorher ging sie verloren, Bio-Verordnung-Bug)
+  - Bio-Stern immer auf den Unterzutaten: Qualität auf Stufe Oberzutat wird auf die landwirtschaftlichen Unterzutaten vererbt (Oberzutat trägt nie */**); Warnhinweis bei Auswahl, vererbte Knospe in der Zutatenliste blass dargestellt
+  - Namensgebende Unterzutaten: %-Angabe bezogen aufs Gesamtprodukt erscheint auf der Etikette; fehlende Menge wird bei der Prüfung gemeldet
+  - «Rezeptur prüfen» mit drei Zuständen: «Bitte Rezeptur prüfen …» / «… erfüllt die Knospe-Anforderungen …» / «… unvollständig oder erfüllt die Anforderungen nicht» (gelb mit Warnsymbol)
+  - Zertifizierungsstelle nicht mehr im roten Fehlerkasten – der gelbe Platzhalter auf der Etikette genügt
+  - Blaue Info-Texte stehen neu unterhalb der Etikette, nicht mehr in der Etikette selbst
+  - Bio-Verordnung: bei zusammengesetzten Zutaten nur noch «Bio» wählbar (kein Knospe); Import-Knospe-Auswahl neu auch auf Stufe Oberzutat (Knospe-Standard)
+  - Zutatenfenster: Unterzutaten-Block eingerückt und optisch abgesetzt; ein Titel pro Fenster (zeigt den Zutatennamen); Speichern-Button ausgegraut mit Hinweis «Menge fehlt» statt versteckt
+  - Zutatenliste: einheitliche Mengenanzeige (Prozente ohne Dezimalstellen, «–» statt «0.0 g»)
+  - Gespeicherte zusammengesetzte Zutaten werden beim Abruf wieder zuverlässig mit allen Unterzutaten wiederhergestellt
+  - «Mandeln» als Suchbegriff ergänzt; französische und italienische Übersetzungen vervollständigt
+  - Vergleichsinstanz mit dem Januar-Stand unter …/v0.8.0/ für die fachliche Verifikation der Herkunftsregeln
+
 ### 0.8.10 (22.06.2026)
   - Mengen von Unterzutaten können als Prozentsatz der Gesamtmenge erfasst werden – die Gesamtmenge (g/ml) bleibt editierbar, Prozente müssen nicht 100 % ergeben
   - Mengenfeld zeigt neu den Zutatennamen an («Menge <Zutat>»)
