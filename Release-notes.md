@@ -1,7 +1,7 @@
 ### 0.8.11 (03.07.2026)
   - Umstellungsknospe auf der Etikette: offizielle Bio-Suisse-Logos (mit/ohne Schweizer Kreuz, dreisprachig) sobald eine Zutat aus Umstellung stammt – mit dem Hinweis «Hergestellt im Rahmen der Umstellung auf die biologische Landwirtschaft.» direkt links vom Logo
   - Knospe-Auswahl im Zutatenfenster: echte Umstellungsknospe-Logos statt abgedunkelter Knospe; Beschriftung neu nur «Herkunft Schweiz» / «Herkunft Import»; Herkunftsfeld direkt unter den Knospe-Buttons, Wildsammlung zuunterst im Fenster
-  - Herkunfts-Prüfung überarbeitet: rote Meldung nur noch für Import-Knospe-Zutaten ohne Herkunftsland, wenn die Import-Knospe auf der Etikette erscheint; nicht-landwirtschaftliche Zutaten (z. B. Dicarbonat) verlangen nie eine Herkunft
+ 
   - Milchprodukte zeigen die Herkunft jetzt auch bei Eingabe aus der lokalen Datenbank – «Butter (CH)» erscheint korrekt (vorher nur «Milch»)
   - Zusammengesetzte Zutaten: auf der Oberzutat erfasste Herkunft erscheint neu auf der Etikette (vorher ging sie verloren, Bio-Verordnung-Bug)
   - Bio-Stern immer auf den Unterzutaten: Qualität auf Stufe Oberzutat wird auf die landwirtschaftlichen Unterzutaten vererbt (Oberzutat trägt nie */**); Warnhinweis bei Auswahl, vererbte Knospe in der Zutatenliste blass dargestellt
