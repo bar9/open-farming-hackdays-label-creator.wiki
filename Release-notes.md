@@ -1,3 +1,16 @@
+### 0.8.12 (13.07.2026)
+- Umstellungsknospe auf der Etikette: Hinweis «Hergestellt im Rahmen der Umstellung …» neu rechts vom Logo (vorher links)
+- Bio-Verordnung: Zutaten-Qualität neu als Auswahlknöpfe (Bio / Nicht-biologisch / Nicht-landwirtschaftlich) – gleiche Bedienung wie bei Knospe
+- Grünes «Bio»-Zeichen oben rechts auf der Etikette, sobald das Produkt als Bio gilt
+- «Rezeptur prüfen» neu auch für die Bio-Verordnung, mit drei Zuständen (bitte prüfen / erfüllt die Anforderungen / unvollständig oder nicht erfüllt); das «Bio»-Zeichen erscheint erst nach erfolgreicher Prüfung
+- Erlaubte nicht-biologische Zutaten (Anhang 3 WBF, z. B. Pektin) dürfen höchstens 5 % der landwirtschaftlichen Zutaten ausmachen – darüber ist «Bio» nicht mehr zulässig
+- «Alle landwirtschaftlichen Zutaten stammen aus biologischer Landwirtschaft» nur noch bei 100 %; zwischen 95–99,99 % Kennzeichnung pro Zutat mit *
+Monoprodukt aus Umstellbetrieb behält «Bio» in der Sachbezeichnung samt Pflichthinweis (vorher fälschlich blockiert)
+- Herkunft wird nach dem berechneten Gewicht bestimmt – auch bei zusammengesetzten Zutaten korrekt (vorher wurde die Menge der Oberzutat ignoriert)
+- Nicht-landwirtschaftliche Zutaten (z. B. Dicarbonat) verlangen nie eine Herkunft; «Dicarbonat» neu in der Datenbank
+- Wildsammlung-Kennzeichnung neu ab genau 10 % Anteil (vorher erst über 10 %)
+
+
 ### 0.8.11 (03.07.2026)
   - Umstellungsknospe auf der Etikette: offizielle Bio-Suisse-Logos (mit/ohne Schweizer Kreuz, dreisprachig) sobald eine Zutat aus Umstellung stammt – mit dem Hinweis «Hergestellt im Rahmen der Umstellung auf die biologische Landwirtschaft.» direkt links vom Logo
   - Knospe-Auswahl im Zutatenfenster: echte Umstellungsknospe-Logos statt abgedunkelter Knospe; Beschriftung neu nur «Herkunft Schweiz» / «Herkunft Import»; Herkunftsfeld direkt unter den Knospe-Buttons, Wildsammlung zuunterst im Fenster
