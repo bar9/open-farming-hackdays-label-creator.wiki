@@ -1,3 +1,16 @@
+### 0.8.13 (30.07.2026)
+
+- Zutat «Mehl» wird in der Zutatenliste als «Weizenmehl» ausgegeben, wenn der hinterlegte Vorschlag «Mehl (Weizenmehl)» gewählt wird (glutenhaltiges Getreide muss mit der Sorte benannt werden)
+- Einzelzutat/Monoprodukt («Keine Zutatenliste»): neu mit Qualitätsauswahl (Bio / Nicht-biologisch / Nicht-landwirtschaftlich, in der Knospe-Umgebung zusätzlich Knospe Schweiz/Import und Umstellungsknospe Schweiz/Import) – dadurch erscheint die Knospe bzw. das «Bio» auch beim Monoprodukt
+- Bio-Verordnung: Zutaten-Qualitäten neu als zusammenhängende Auswahlknöpfe in fixer Reihenfolge; abhängige Felder (Umstellbetrieb, erlaubte Ausnahme) erscheinen darunter – keine springenden Optionen mehr
+- Grünes «Bio»-Zeichen erscheint neu automatisch, sobald die Rezeptur die Bio-Anforderungen erfüllt, ohne Klick auf «Rezeptur prüfen» (die Hinweistexte bleiben am Prüf-Button)
+- Bio-V: eine nicht-biologische Zutat ohne Häkchen «Erlaubte nicht-biologische Zutat» blockiert «Bio» korrekt, mit konkretem Hinweis auf den Grund (vorher fälschlich akzeptiert)
+- Knospe: erlaubte nicht-biologische Zutaten (z. B. Pektin) dürfen höchstens 5 % der landwirtschaftlichen Zutaten ausmachen – darüber kein Knospe-Logo, mit konkretem Hinweis (bisher nur bei der Bio-Verordnung geprüft)
+- Knospe: «Bio» wird an die Sachbezeichnung angehängt, wenn das Produkt Knospe-fähig ist (analog Bio-Verordnung); bei zusammengesetzten Umstellungsprodukten entfällt der Zusatz
+- Bio-Verordnung: neue Option «Aus biologisch zertifizierter Wildsammlung» (Kennzeichnung ab 10 % Anteil mit °, darunter als Text bei der Zutat); der Knospe-Wortlaut bleibt vorerst unverändert
+- Nicht-landwirtschaftliche Zutaten aus der Datenbank (z. B. Dicarbonat, Salz, Wasser) werden automatisch als «Nicht-landwirtschaftlich» vorausgewählt und ausgegraut – wie bei der Allergen-Kennzeichnung
+- Einheitliche Eingabefelder auf der ganzen Oberfläche (durchgehend umrandet); Kopfzeile mit feiner Trennlinie
+
 ### 0.8.12 (13.07.2026)
 - Umstellungsknospe auf der Etikette: Hinweis «Hergestellt im Rahmen der Umstellung …» neu rechts vom Logo (vorher links)
 - Bio-Verordnung: Zutaten-Qualität neu als Auswahlknöpfe (Bio / Nicht-biologisch / Nicht-landwirtschaftlich) – gleiche Bedienung wie bei Knospe
