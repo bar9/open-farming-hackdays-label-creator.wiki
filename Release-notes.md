@@ -1,3 +1,8 @@
+### 0.8.14 (11.08.2026)
+- zusätzliche Unterstützer-Logos
+- FAQ Bereich
+- Twint QR Code für Unterstützer
+
 ### 0.8.13 (30.07.2026)
 
 - Zutat «Mehl» wird in der Zutatenliste als «Weizenmehl» ausgegeben, wenn der hinterlegte Vorschlag «Mehl (Weizenmehl)» gewählt wird (glutenhaltiges Getreide muss mit der Sorte benannt werden)
