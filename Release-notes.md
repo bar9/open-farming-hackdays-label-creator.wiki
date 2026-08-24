@@ -1,3 +1,10 @@
+### 0.8.15 (24.08.2026)
+- Spezielles Anzahl-Handling für Eier (Stückzahl)
+- Bugfix standard-Qualität nach "Speichern und nächste Zutat".
+- Platzierung Wildsammlung-Checkbox
+- Nur Zutaten aus Wildsammlung -> kein Hinweis bez. landwirtschaftlichen Zutaten
+- Position "Namensgebende Zutat" bei zusammengesetzten Zutaten
+
 ### 0.8.14 (11.08.2026)
 - zusätzliche Unterstützer-Logos
 - FAQ Bereich
