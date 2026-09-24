@@ -1,3 +1,18 @@
+### 0.8.20 (24.09.2026)
+
+• Aus «Link kopieren» wird «Teilen»: der Knopf trägt neu ein Teilen-Symbol, das Kopieren ist dort benannt, wo es geschieht – auf dem Knopf im Dialog
+• QR-Code des Links direkt im Teilen-Fenster: die Rezeptur lässt sich damit ohne Abtippen aufs Handy holen oder im Verarbeitungsraum aufhängen (bei sehr langen vollständigen Links entfällt der Code, das Textfeld bleibt der Weg)
+• Neuer Knopf «Etikette kopieren» unter der Vorschau: legt den Etikettentext als sauberen Klartext in die Zwischenablage, zum Einfügen in ein Druck- oder Schreibprogramm. Das Markieren aus der Vorschau heraus war unbrauchbar, weil Hinweise und Formatierungsreste mitkamen
+• Die Etikette quittiert das Kopieren selbst mit einem kurzen grünen Aufleuchten – der Blick liegt in dem Moment auf der Vorschau, nicht auf dem Knopf
+• Bugfix: Der geteilte Link enthielt keine Daten – Empfänger sahen ein leeres Formular. Der Kurz-Link verbarg das, weil man das Ziel erst beim Öffnen sieht
+• Eigener Kurz-Link-Dienst auf declarino.ch statt Fremdanbieter: schneller, ohne Zwischenseite, und die Rezeptur bleibt im Haus. Fällt er aus, springen Fremddienste ein – der Hinweis nennt dann auch den tatsächlichen Anbieter
+• Kurz-Link ist neu die Vorgabe und wird beim Öffnen des Fensters sofort erzeugt; der vollständige Link bleibt einen Klick entfernt
+• Teilen-Fenster zeigt von Anfang an einen kopierbaren Link, statt bis zur Antwort des Kürzungsdienstes leer zu bleiben
+• Cookiefreie Reichweitenmessung (Umami, EU-Hosting); Adresszeilen-Inhalte sind ausgenommen, damit Herstellerdaten aus geteilten Links nicht mitgesendet werden
+• Datenschutzerklärung erscheint neu in der Sprache der Oberfläche (vorher immer auf Deutsch)
+• Bugfix: Direktaufruf von Unterseiten führte teils ins Leere (SPA-Fallback)
+• Aktualisierung aller Abhängigkeiten, umfangreiche Aufräumarbeiten im Code und zusätzliche automatisierte Tests (ohne sichtbare Auswirkungen)
+
 ### 0.8.15 (24.08.2026)
 - Spezielles Anzahl-Handling für Eier (Stückzahl)
 - Bugfix standard-Qualität nach "Speichern und nächste Zutat".
