@@ -1,17 +1,16 @@
 ### 0.8.21 (07.10.2026)
-│ 
-│ - Zutatenvorschläge aus der Nährwertdatenbank fielen zeitweise aus, weil die Schnittstelle des BLV sporadisch Fehler meldet. Die App fragt jetzt automatisch nochmals nach; bleibt die Datenbank stumm, erscheinen trotzdem die eigenen Vorschläge (z. B. «Mehl → Weizenmehl»)
-│ - «Bio» in der Sachbezeichnung wird nicht mehr automatisch hinten angehängt. Erfüllt die Rezeptur die Bio- bzw. Knospe-Anforderungen, erscheint unter der Sachbezeichnung der Knopf «Bio» ergänzen, der «Bio» ins Feld schreibt (Deutsch vorne, Französisch/Italienisch hinten). Steht «Bio» schon im Namen, gibt es keine Doppelung; steht es dort, obwohl die Rezeptur es nicht erlaubt, erscheint eine Warnung
-│ - Knospe-Etikette zeigt alle erfassten Herkunftsländer der landwirtschaftlichen Zutaten, wie bei der Bio-Verordnung. Bisher verschwanden die Länder, sobald eine Nicht-CH-Zutat den Schweizer Anteil unter 90 % drückte. Der Schweizer Anteil bestimmt weiterhin, ob das Logo das Schweizerkreuz trägt
-│ - Bugfix: Wer zuerst das Herkunftsland (z. B. IT) und danach «Bio (Knospe)» wählte, verlor das Land. Es bleibt jetzt erhalten und die Zutat wird zur Import-Knospe
-│ - «Rezeptur prüfen» nennt neu die Zutat, die Bio bzw. Knospe verhindert (z. B. «Rotwein: nicht Knospe-zertifiziert»). «Keine Fehler gefunden» erscheint nur noch, wenn auch die Bio-/Knospe-Prüfung bestanden ist, und widerspricht damit nicht mehr dem Hinweis unter der Etikette
-│ - Zusammengesetzte Zutaten: Wasser, Salz und andere nicht-landwirtschaftliche Unterzutaten machen die Qualität nicht mehr «Nicht-biologisch» (ein Sauerteig aus Knospe-Mehl und Wasser gilt jetzt auch im Eingabefenster als Knospe). Das Eingabefenster nennt zusätzlich die Variante («Herkunft Schweiz» / «Herkunft Import»)
-│ - Zusammengesetzte Zutaten in der Zutatenübersicht: das Knospe-Logo mit Schweizerkreuz erscheint erst ab 90 % Schweizer Anteil der Unterzutaten (vorher schon bei einer einzigen CH-Unterzutat). Ist die Qualität nur aus den Unterzutaten abgeleitet, wird das Logo blass dargestellt
-│ - Knospe: Wildsammlung neu «aus biologisch zertifizierter Wildsammlung», gleich wie bei der Bio-Verordnung
-│ - Im Kopfbereich steht neu das vollständige Bio-Suisse-Logo, wie auf der Einstiegsseite
-│ - Hinweis am deaktivierten «Speichern»-Knopf wird nicht mehr am Fensterrand abgeschnitten
-│ - Überarbeitete Hilfetexte (Sachbezeichnung mit Link zur VLpH, Haltbarkeit, Zusatzinformationen, zusammengesetzte Zutaten, namensgebende Zutat, Bio Knospe) in allen drei Sprachen
-│ - Zusätzliche automatisierte Tests und Aufräumarbeiten im Code (ohne sichtbare Auswirkungen)
+- Zutatenvorschläge aus der Nährwertdatenbank fielen zeitweise aus, weil die Schnittstelle des BLV sporadisch Fehler meldet. Die App fragt jetzt automatisch nochmals nach; bleibt die Datenbank stumm, erscheinen trotzdem die eigenen Vorschläge (z. B. «Mehl → Weizenmehl»)
+- «Bio» in der Sachbezeichnung wird nicht mehr automatisch hinten angehängt. Erfüllt die Rezeptur die Bio- bzw. Knospe-Anforderungen, erscheint unter der Sachbezeichnung der Knopf «Bio» ergänzen, der «Bio» ins Feld schreibt (Deutsch vorne, Französisch/Italienisch hinten). Steht «Bio» schon im Namen, gibt es keine Doppelung; steht es dort, obwohl die Rezeptur es nicht erlaubt, erscheint eine Warnung
+- Knospe-Etikette zeigt alle erfassten Herkunftsländer der landwirtschaftlichen Zutaten, wie bei der Bio-Verordnung. Bisher verschwanden die Länder, sobald eine Nicht-CH-Zutat den Schweizer Anteil unter 90 % drückte. Der Schweizer Anteil bestimmt weiterhin, ob das Logo das Schweizerkreuz trägt
+- Bugfix: Wer zuerst das Herkunftsland (z. B. IT) und danach «Bio (Knospe)» wählte, verlor das Land. Es bleibt jetzt erhalten und die Zutat wird zur Import-Knospe
+- «Rezeptur prüfen» nennt neu die Zutat, die Bio bzw. Knospe verhindert (z. B. «Rotwein: nicht Knospe-zertifiziert»). «Keine Fehler gefunden» erscheint nur noch, wenn auch die Bio-/Knospe-Prüfung bestanden ist, und widerspricht damit nicht mehr dem Hinweis unter der Etikette
+- Zusammengesetzte Zutaten: Wasser, Salz und andere nicht-landwirtschaftliche Unterzutaten machen die Qualität nicht mehr «Nicht-biologisch» (ein Sauerteig aus Knospe-Mehl und Wasser gilt jetzt auch im Eingabefenster als Knospe). Das Eingabefenster nennt zusätzlich die Variante («Herkunft Schweiz» / «Herkunft Import»)
+- Zusammengesetzte Zutaten in der Zutatenübersicht: das Knospe-Logo mit Schweizerkreuz erscheint erst ab 90 % Schweizer Anteil der Unterzutaten (vorher schon bei einer einzigen CH-Unterzutat). Ist die Qualität nur aus den Unterzutaten abgeleitet, wird das Logo blass dargestellt
+- Knospe: Wildsammlung neu «aus biologisch zertifizierter Wildsammlung», gleich wie bei der Bio-Verordnung
+- Im Kopfbereich steht neu das vollständige Bio-Suisse-Logo, wie auf der Einstiegsseite
+- Hinweis am deaktivierten «Speichern»-Knopf wird nicht mehr am Fensterrand abgeschnitten
+- Überarbeitete Hilfetexte (Sachbezeichnung mit Link zur VLpH, Haltbarkeit, Zusatzinformationen, zusammengesetzte Zutaten, namensgebende Zutat, Bio Knospe) in allen drei Sprachen
+- Zusätzliche automatisierte Tests und Aufräumarbeiten im Code (ohne sichtbare Auswirkungen)
 
 ### 0.8.20 (24.09.2026)
 
