@@ -1,3 +1,7 @@
+### 0.8.22 (08.10.2026)
+- Knospe: Auf der Etikette stehen die Herkunftsländer wieder nur dort, wo sie vorgeschrieben sind (unter 90 % CH-Anteil: Zutaten ab 50 %, Eier und Honig ab 10 %, Fisch ab 10 %, Milch, Fleisch und Insekten immer, Schweizer Zutaten ab 10 %). Eier und Honig werden neu auch am Namen erkannt.
+- Neuer Hinweis unter der Etikette: Freiwillige Herkunftsangaben können nach dem Kopieren der Etikette von Hand ergänzt werden.
+
 ### 0.8.21 (07.10.2026)
 - Zutatenvorschläge aus der Nährwertdatenbank fielen zeitweise aus, weil die Schnittstelle des BLV sporadisch Fehler meldet. Die App fragt jetzt automatisch nochmals nach; bleibt die Datenbank stumm, erscheinen trotzdem die eigenen Vorschläge (z. B. «Mehl → Weizenmehl»)
 - «Bio» in der Sachbezeichnung wird nicht mehr automatisch hinten angehängt. Erfüllt die Rezeptur die Bio- bzw. Knospe-Anforderungen, erscheint unter der Sachbezeichnung der Knopf «Bio» ergänzen, der «Bio» ins Feld schreibt (Deutsch vorne, Französisch/Italienisch hinten). Steht «Bio» schon im Namen, gibt es keine Doppelung; steht es dort, obwohl die Rezeptur es nicht erlaubt, erscheint eine Warnung
