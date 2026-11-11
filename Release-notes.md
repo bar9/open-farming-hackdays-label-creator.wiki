@@ -1,3 +1,7 @@
+### 0.8.26 (11.11.2026)
+- Fehlt die Herkunft bei einer zusammengesetzten Zutat, erklärt die Meldung neu, dass sie entweder bei der Zutat selbst (z. B. gekaufte Mischung) oder bei den Unterzutaten erfasst werden kann, aber nur auf einer Ebene
+- Zusammengesetzte Unterzutaten geben die Herkunft ihrer landwirtschaftlichen Zutaten jetzt zuverlässig nach oben weiter (bisher nur die Qualität, wenn die Unterzutat selbst als nicht-landwirtschaftlich markiert war)
+
 ### 0.8.25 (11.11.2026)
 - Logos werden konservativer vergeben: Zutaten ohne Gewichtsangabe, die nicht sicher aus der Schweiz stammen, verhindern das Schweizerkreuz (bisher fielen sie aus der Anteilsrechnung und konnten ein unberechtigtes Kreuz ermöglichen). Eine Zutat zählt nur als Schweiz, wenn alle ihre Herkünfte CH sind
 - Erlaubte nicht-biologische Zutaten ohne Gewichtsangabe gelten im 5-%-Budget als überschritten (ihr Anteil ist nicht prüfbar)
