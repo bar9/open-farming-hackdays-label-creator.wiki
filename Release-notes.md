@@ -1,3 +1,10 @@
+### 0.8.25 (11.11.2026)
+- Logos werden konservativer vergeben: Zutaten ohne Gewichtsangabe, die nicht sicher aus der Schweiz stammen, verhindern das Schweizerkreuz (bisher fielen sie aus der Anteilsrechnung und konnten ein unberechtigtes Kreuz ermöglichen). Eine Zutat zählt nur als Schweiz, wenn alle ihre Herkünfte CH sind
+- Erlaubte nicht-biologische Zutaten ohne Gewichtsangabe gelten im 5-%-Budget als überschritten (ihr Anteil ist nicht prüfbar)
+- Eingabefenster und Zutatenübersicht zeigen für zusammengesetzte Zutaten jetzt immer dieselbe Knospe-Einstufung; ohne Herkunftsangaben steht neu «Herkunft unbekannt» statt fälschlich «Herkunft Import»
+- Neue Warnung, wenn die Mengen der Unterzutaten die Menge der zusammengesetzten Zutat nicht decken (bisher wurde still mit der kleineren Summe gerechnet, inkl. falscher Prozentangaben)
+- Die Herkunft einer zusammengesetzten Zutat erscheint nicht mehr doppelt (bei der Unterzutat und zusätzlich an der Klammer)
+
 ### 0.8.24 (11.11.2026)
 - «Mehl (Durchschnitt)» aus der Nährwertdatenbank wird als «Weizenmehl» deklariert und fett als Allergen ausgegeben. Knöpflimehl ist neu ebenfalls als Allergen hinterlegt
 - Vanille und Vanillezucker neu in den Zutatenvorschlägen
