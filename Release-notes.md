@@ -1,4 +1,4 @@
-### 0.9.0 (11.11.2026)
+### 0.8.24 (11.11.2026)
 - «Mehl (Durchschnitt)» aus der Nährwertdatenbank wird als «Weizenmehl» deklariert und fett als Allergen ausgegeben. Knöpflimehl ist neu ebenfalls als Allergen hinterlegt
 - Vanille und Vanillezucker neu in den Zutatenvorschlägen
 - Zutatennamen mit Kommas (z. B. «Kakaopulver, entölt, ohne Zucker») erscheinen auf der Etikette ohne Kommas, damit sie nicht wie mehrere Zutaten aussehen
