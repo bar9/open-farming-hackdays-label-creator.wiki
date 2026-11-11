@@ -1,3 +1,21 @@
+### 0.9.0 (11.11.2026)
+- «Mehl (Durchschnitt)» aus der Nährwertdatenbank wird als «Weizenmehl» deklariert und fett als Allergen ausgegeben. Knöpflimehl ist neu ebenfalls als Allergen hinterlegt
+- Vanille und Vanillezucker neu in den Zutatenvorschlägen
+- Zutatennamen mit Kommas (z. B. «Kakaopulver, entölt, ohne Zucker») erscheinen auf der Etikette ohne Kommas, damit sie nicht wie mehrere Zutaten aussehen
+- Teilen: Vorgabe ist wieder der vollständige Link, beim Öffnen wird nichts gespeichert. Der Kurz-Link wird erst auf Wunsch erzeugt und speichert die Rezeptur auf declarino.ch
+- Neue Knöpfe «QR-Code kopieren» und «QR-Code herunterladen» im Teilen-Fenster
+- «Etikette kopieren» behält beim Einfügen in Word oder ein Mailprogramm den Fettdruck der Allergene
+- Aufbewahrungshinweise lassen sich per Knopf übernehmen statt abschreiben
+- «Menge / Preis» heisst neu «Verpackungseinheit (Inhalt / Preis)», mit Hinweis, dass es um eine einzelne Packung geht
+- Überarbeiteter Hilfetext zu «Mengen als Prozent erfassen»
+- FAQ: Wie deklariere ich eine Mischung (z. B. Guetzlimischung)?
+
+### 0.8.23 (11.11.2026)
+- Eingebettete Links (iFrame) mit «weight»/«volume» öffnen das Formular wieder ausgefüllt
+- «Jodsalz», «Salz jodiert» und «Meersalz» gelten als Salz (nicht landwirtschaftlich)
+- Knospe: Die Meldung «Herkunft erforderlich» nennt die Regel, die tatsächlich greift
+- Zusätzliche automatisierte Tests, Aktualisierung der Abhängigkeiten (ohne sichtbare Auswirkungen)
+
 ### 0.8.22 (08.10.2026)
 - Knospe: Auf der Etikette stehen die Herkunftsländer wieder nur dort, wo sie vorgeschrieben sind (unter 90 % CH-Anteil: Zutaten ab 50 %, Eier und Honig ab 10 %, Fisch ab 10 %, Milch, Fleisch und Insekten immer, Schweizer Zutaten ab 10 %). Eier und Honig werden neu auch am Namen erkannt.
 - Neuer Hinweis unter der Etikette: Freiwillige Herkunftsangaben können nach dem Kopieren der Etikette von Hand ergänzt werden.
