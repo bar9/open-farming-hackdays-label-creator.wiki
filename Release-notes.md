@@ -1,3 +1,7 @@
+### 0.8.28 (13.11.2026)
+- Knospe: Milch und Milchprodukte zeigen ihre Herkunft auf der Etikette jetzt immer, auch wenn die Nährwertdatenbank sie einer anderen Kategorie zuordnet (z. B. Butter unter «Fette», Greyerzer unter «Hartkäse»)
+- Bekannte Allergene werden auch in früher gespeicherten Links fett ausgegeben, wenn sie dort nicht als Allergen markiert waren (z. B. Greyerzer)
+
 ### 0.8.27 (12.11.2026)
 - «Greyerzer, vollfett» und andere Zutaten mit Komma im Namen werden wieder als Allergen erkannt und fett ausgegeben
 - «Namensgebend» wirkt sich nur noch auf die Mengenangabe (%) aus, nicht mehr auf die Herkunftsangabe
