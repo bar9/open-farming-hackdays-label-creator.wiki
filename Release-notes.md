@@ -1,5 +1,4 @@
 ### 0.8.27 (12.11.2026)
-- Knospe: Milch und Milchprodukte zeigen ihre Herkunft auf der Etikette jetzt immer, auch wenn die Zutat ohne Kategorie aus der Nährwertdatenbank kommt oder von Hand erfasst wird (z. B. Butter, Greyerzer, Vollmilchpulver)
 - «Greyerzer, vollfett» und andere Zutaten mit Komma im Namen werden wieder als Allergen erkannt und fett ausgegeben
 - «Namensgebend» wirkt sich nur noch auf die Mengenangabe (%) aus, nicht mehr auf die Herkunftsangabe
 - «Rezeptur prüfen» verlangt ein Herkunftsland nur noch, wenn es auch auf der Etikette erscheinen muss. Beispiel: Importierter Zucker unter 50 % braucht kein Land mehr; ein freiwillig erfasstes Land bleibt in der Rezeptur, erscheint aber nicht auf der Etikette
