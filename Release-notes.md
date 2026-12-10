@@ -1,3 +1,8 @@
+### 0.8.30 (10.12.2026)
+- Desktop: Die Etikette rechts bleibt beim Runterscrollen sichtbar, nur der Eingabebereich links scrollt
+- Platzhalter im Feld «E-Mail» zeigt eine neutrale Beispieladresse
+- Aufräumarbeiten im Code (ohne sichtbare Auswirkungen)
+
 ### 0.8.29 (26.11.2026)
 - FAQ ergänzt
 
